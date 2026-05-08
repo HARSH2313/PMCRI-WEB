@@ -38,7 +38,7 @@ export default function Header() {
 
                 <Image
                   src="/logo.png"
-                  alt="Pinnacle Medical Centre Logo"
+                  alt="PMCRI Logo"
                   fill
                   className="object-contain p-2"
                   priority
